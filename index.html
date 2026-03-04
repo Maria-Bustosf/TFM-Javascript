@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inicio - Farmacia Donpepe</title>
+    <link rel="stylesheet" href="./css/estilos.css">
+    <script src="./script/script.js" defer></script>
+    <script src="./script/galeria.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <nav class="navbar" id="navbar">
+                <h1>Farmacia<br>Donpepe</h1>
+            <ul>
+                <li><a class="enlace active" href="./index.html">Inicio</a></li>
+                <li><a class="enlace" href="./views/galeria.html">Productos</a></li>
+                <li><a class="enlace" href="./views/presupuesto.html">Presupuesto</a></li>
+                <li><a class="enlace" href="./views/contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+        
+            <div class="titulo-hero">
+                <h1 class="titulo-h1">
+                Farmacia <br> D(<span class="contenedor-pill"><img src="./assets/images/pildora.png" alt="pildora"></span>)npepe
+                </h1>
+                <h2>Tu salud, nuestra dedicacion</h2>
+             <p class="hero-tag">Desde 1986 · Valencia</p>
+
+            </div>  
+        </section>
+       
+    <section class="main-grid">  
+        <aside class="barra-lateral">
+            <div class="bl-logo">
+                <h3>Farmacia Donpepe</h3>
+                <img src="./assets/images/logo.svg" alt="farmaco">
+            </div>
+            <div class="bl-direccion">
+                <a href="./views/contacto.html">
+                    <h3>Encuentranos</h3>
+                    <img src="./assets/images/location.svg" alt="icono de ubicacion">
+                </a>
+            </div>      
+            <div class="bl-horarios">
+                <h2>Horarios</h2>
+                <p id="estado-farmacia"></p> 
+                <p><strong>Lunes a viernes</strong> <br> 09:00 - 19:00 hrs</p>
+                <p><strong>Sábados</strong> <br> 09:30 - 13:30 hrs</p>
+                <p><strong>Domingo</strong><br>Cerrado</p>
+            </div>
+
+            <div class="bl-imc" id="bl-imc">
+                <h3>Calculadora IMC</h3>
+                <p>Calcula tu IMC con nuestra calculadora</p>
+                <div class="imc-form">
+                    <input type="number" id="peso" placeholder="Peso (kg)">
+                    <input type="number" id="altura" placeholder="Estatura (cm)">
+                    <button id="btn-imc">Calcular</button>
+                </div>
+                <p id="resultado-imc"></p>
+            </div>
+            <div class="bl-newsletter">
+                <form class="bl-form">
+                        <p>Ingresa tu correo para recibir información y promociones</p><br>
+                        <label>Suscríbete</label>
+                        <input type="email" id="email-2" name="email">
+                        <button>Enviar</button>
+                </form>
+            </div>
+            <div class="bl-marcas">
+                <h3>Marcas</h3>
+                <div class="marcas-grid">
+                    <img src="./assets/images/clinique.jpg" alt="logo clinique">
+                    <img src="./assets/images/loreal.jpg" alt="logo loreal">
+                    <img src="./assets/images/neutrogena.jpg" alt="logo neutrogena">
+                    <img src="./assets/images/ordinary.jpg" alt="logo ordinary">
+                    <img src="./assets/images/vichy.jpg" alt="logo vichy">
+                    <img src="./assets/images/isdin.jpg" alt="logo isdin">
+                </div>
+            </div>
+        </aside>
+     
+        <div class="main-section">
+            <div class="historia">
+                <div class="historia-titulo">Nuestra historia</div>
+                <div class="historia-parrafo">
+                    <p>Somos un punto de encuentro en el barrio, un lugar donde cada consulta se atiende con calma y respeto.
+                        Durante años hemos acompañado a familias ofreciendo orientación y soluciones adaptadas a cada situación. Creemos que la farmacia no es solo un lugar donde recoger un tratamiento, sino un espacio donde sentirse escuchado y bien atendido.
+                    </p>
+                </div>
+            </div>
+
+            <div class="historia-cajitas">
+                <div class="historia-cajita historia-cajita-oscura">
+                    <div class="historia-numero">1986</div>
+                    <div class="historia-texto">Año de fundación en el corazón del barrio</div>
+                </div>
+                <div class="historia-cajita">
+                    <div class="historia-numero">38</div>
+                    <div class="historia-texto">Años cuidando familias</div>
+                </div>
+                <div class="historia-cajita">
+                    <div class="historia-numero">4k</div>
+                    <div class="historia-texto">Clientes de confianza</div>
+                </div>
+            </div>
+            <div class="servicios">
+                <div>
+                    <h3>Nuestros servicios</h3>
+                </div>
+                <div class="lista-enlaces">
+                    <ul class="ul-enlaces">
+                        <li data-img="./assets/images/envio.jpg">Envío - Click & Collect</li>
+                        <li data-img="./assets/images/dermato.jpg">Dermatología</li>
+                        <li data-img="./assets/images/atencion.jpg">Atención telefónica</li>
+                        <li data-img="./assets/images/constantes.jpg">Toma de constantes</li>
+                    </ul> 
+                    <div class="servicios-imagen">  
+                        <img id="imagen-dinamica" src="./assets/images/envio.jpg" alt="imagenes de servicios ofrecidos">
+                    </div>
+                </div>
+            </div>
+            <div class="convenio">
+                <p class="convenio-par">Colaboraciones</p>
+                <h2 class="convenio-titulo">Revisa nuestros convenios</h2>
+                <p class="convenio-desc">Tenemos acuerdos especiales con centros de rehabilitación integral para tratamientos personalizados.</p>
+                
+                <div class="convenio-links">
+                    <a href="./views/galeria.html" class="convenio-link">
+                        Convenios disponibles <span>→</span>
+                    </a>
+                    <a href="./views/presupuesto.html" class="convenio-link">
+                        Consulta tu presupuesto <span>→</span>
+                    </a>
+            </div>
+            <div class="stock">
+                <div class="stock-titulo">  
+                    <h2>Stock</h2>
+                    <h3>Revisa nuestra disponibilidad de medicamentos</h3>
+                </div>
+                <div class="contenedor1">                    
+                </div>
+            </div>
+            <div class="enlaces-blog">
+                <h2>BLOG</h2>
+                <ul>
+                    <li><a href="#">Recomendaciones generales sobre el cuidado en salud</a></li>
+                    <li><a href="#">Preparate para los cambios de temperatura</a></li>
+                    <li><a href="#">Tips para sobrevivir este invierno</a></li>
+                    <li><a href="#">Hablemos de hormonas</a></li>
+                    <li><a href="#">Qué protector solar usar en invierno</a></li>
+                </ul>
+            </div>
+        </div>
+        </div>
+    </section>
+</main>
+
+
+    <footer class="footer-inner">
+        <div class="titulos-footer">
+            <div>Redes sociales</div>
+            <div>Nosotros</div>
+            <div>Encuentranos</div>
+            <div>Información legal</div>
+        </div>
+        <div class="footer-contenido">
+            <div class="social-media-icons">
+                    <img src="./assets/iconos/facebook.jpg" alt="icono-facebook" width="736" height="736">
+                    <img src="./assets/iconos/gmail.jpg" alt="icono-gmail" width="736" height="736">
+                    <img src="./assets/iconos/instagram.jpg" alt="icono-instagram" width="736" height="736">
+                    <img src="./assets/iconos/tiktok.jpg" alt="icono-tiktok" width="736" height="736">
+                    <img src="./assets/iconos/whatsapp.jpg" alt="icono-whatsapp" width="736" height="736">
+                    <img src="./assets/iconos/x-icon.jpg" alt="icono-x" width="736" height="736">
+            </div>
+            <div class="info-empresa">
+                <ul>
+                    <li><a href="#">FAQ</a></li>
+                    <li><a href="#">Acerca de nosotros</a></li>
+                </ul>
+            </div>
+            <div class="direccion">
+                <h3>Dirección</h3>
+                <p>Avenida del Reino de Valencia<br>46015<br>Valencia</p>
+            </div>
+            <div>
+                <ul>
+                    <li><a href="#">Aviso legal</a></li>
+                    <li><a href="#">Política de privacidad</a></li>
+                    <li><a href="#">Política de cookies</a></li>
+                    <li><a href="#">Terminos y condiciones</a></li>
+                </ul>
+            </div>
+            
+        </div>
+        <div class="derechos">
+            <p>Todos los derechos reservados</p>
+        </div>
+    </footer>
+    
+</body>
+</html>
+

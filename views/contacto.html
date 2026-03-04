@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto</title>
+    <!-- Estilos-->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" >
+    <link rel="stylesheet" href="https://unpkg.com/leaflet-routing-machine@latest/dist/leaflet-routing-machine.css" >
+    <link rel="stylesheet" href="../css/contacto.css">
+    <link rel="stylesheet" href="../css/estilos.css">
+   
+    <!-- Scripts -->    
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+    <script src="https://unpkg.com/leaflet-routing-machine@latest/dist/leaflet-routing-machine.js"></script>
+    <script src="../script/contacto.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <nav class="navbar" id="navbar">
+            <h1>Farmacia<br>Donpepe</h1>    
+            <ul>
+                <li><a class="enlace" href="../index.html">Inicio</a></li>
+                <li><a class="enlace" href="./galeria.html">Productos</a></li>
+                <li><a class="enlace" href="./presupuesto.html">Presupuesto</a></li>
+                <li><a class="enlace active" href="./contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+
+    </header>
+    <main>
+        <div class="main-grid">  
+            <aside class="barra-lateral">
+                <div class="bl-logo">
+                    <h2>Farmacia Donpepe</h2>
+                    <img src="../assets/images/logo.svg" alt="farmaco">
+                </div>
+                <div class="bl-direccion">
+                    <a href="./contacto.html">
+                        <h3>Encuentranos</h3>
+                        <img src="../assets/images/location.svg" alt="icono de ubicacion">
+                    </a>
+                </div>      
+                <div class="bl-horarios">
+                    <h3>Horarios</h3>
+                    <p id="estado-farmacia"></p> 
+                    <p><strong>Lunes a viernes</strong> <br> 09:00 - 19:00 hrs</p>
+                    <p><strong>Sábados</strong> <br> 09:30 - 13:30 hrs</p>
+                    <p><strong>Domingo</strong><br>Cerrado</p>
+                </div>
+
+                <div class="bl-newsletter">
+                    <form class="bl-form">
+                            <p>Ingresa tu correo para recibir información y promociones</p><br>
+                            <label>Suscríbete</label>
+                            <input type="email" id="email-2" name="email">
+                            <button>Enviar</button>
+                    </form>
+                </div>
+                <div class="bl-marcas">
+                    <h3>Marcas</h3>
+                    <div class="marcas-grid">
+                        <img src="../assets/images/clinique.jpg" alt="logo clinique">
+                        <img src="../assets/images/loreal.jpg" alt="logo loreal">
+                        <img src="../assets/images/neutrogena.jpg" alt="logo neutrogena">
+                        <img src="../assets/images/ordinary.jpg" alt="logo ordinary">
+                        <img src="../assets/images/vichy.jpg" alt="logo vichy">
+                        <img src="../assets/images/isdin.jpg" alt="logo isdin">
+                    </div>
+                </div>
+                <div class="resena">
+                    <p>Farmacia Donpepe es una farmacia de barrio donde ofrecemos mucho más que tratamiento farmacológicos. Entregando la mejor atención desde 1986</p>
+                </div>
+            </aside>
+            <div id="map"></div>
+        </div>
+
+    </main>
+
+
+    <footer class="footer-inner">
+        <div class="titulos-footer">
+            <div>Redes sociales</div>
+            <div>Nosotros</div>
+            <div>Encuentranos</div>
+            <div>Información legal</div>
+        </div>
+        <div class="footer-contenido">
+            <div class="social-media-icons">
+                    <img src="../assets/iconos/facebook.jpg" alt="icono-facebook" width="736" height="736">
+                    <img src="../assets/iconos/gmail.jpg" alt="icono-gmail" width="736" height="736">
+                    <img src="../assets/iconos/instagram.jpg" alt="icono-instagram" width="736" height="736">
+                    <img src="../assets/iconos/tiktok.jpg" alt="icono-tiktok" width="736" height="736">
+                    <img src="../assets/iconos/whatsapp.jpg" alt="icono-whatsapp" width="736" height="736">
+                    <img src="../assets/iconos/x-icon.jpg" alt="icono-x" width="736" height="736">
+            </div>
+            <div class="info-empresa">
+                <ul>
+                    <li><a href="#">FAQ</a></li>
+                    <li><a href="#">Acerca de nosotros</a></li>
+                </ul>
+            </div>
+            <div class="direccion">
+                <h4>Dirección</h4>
+                <p>Avenida del Reino de Valencia<br>46015<br>Valencia</p>
+            </div>
+            <div>
+                <ul>
+                    <li><a href="#">Aviso legal</a></li>
+                    <li><a href="#">Política de privacidad</a></li>
+                    <li><a href="#">Política de cookies</a></li>
+                    <li><a href="#">Terminos y condiciones</a></li>
+                </ul>
+            </div>
+            
+        </div>
+        <div class="derechos">
+            <p>Todos los derechos reservados</p>
+        </div>
+    </footer>
+    
+</body>
+</html>
+

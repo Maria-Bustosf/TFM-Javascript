@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario/Presupuesto</title>
+    <link rel="stylesheet" href="../css/presupuesto.css">
+    <link rel="stylesheet" href="../css/estilos.css">
+    <script src="../script/presupuesto.js" defer></script>
+    
+</head>
+<body>
+
+    <header>
+        <nav class="navbar" id="navbar">
+            <h1>Farmacia<br>Donpepe</h1>    
+            <ul>
+                <li><a class="enlace" href="../index.html">Inicio</a></li>
+                <li><a class="enlace" href="./galeria.html">Productos</a></li>
+                <li><a class="enlace active" href="./presupuesto.html">Presupuesto</a></li>
+                <li><a class="enlace" href="./contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+<main>
+    <!--Formulario-->
+        <section class="formu-1">
+                <div class="izquierda">
+                    <div class="izq-titulo">Farmacia Donpepe</div>
+                    <div>
+                        <h2>Solicita tu presupuesto</h2>
+                        <p>Si te han recetado algún tratamiento de corta/larga duración o estás en tratamiento por enfermedad crónica... Cuéntanos que necesitas y te enviaremos una propuesta personalizada.</p>
+                    </div>
+                </div>
+
+            <div class="derecha">
+                <form id="formulario">
+                <h2>Ingresa tus datos</h2>
+                    <fieldset>
+                        <div class="form-control">
+                            <label for="nombre">Nombre</label>
+                            <input id="nombre" type="text" name="nombre">
+                            <small>Error mensaje</small>
+                        </div>
+                        <div class="form-control">
+                            <label for="apellido">Apellidos</label>
+                            <input id="apellido" type="text" name="apellido">
+                            <small>Error mensaje</small>
+
+                        </div>
+                        <div class="form-control">
+                            <label for="telefono">Teléfono</label>
+                            <input id="telefono" type="tel" name="telefono">
+                            <small>Error mensaje</small>
+                        </div>
+                        <div class="form-control">
+                            <label for="email">Email</label>
+                            <input id="email" type="email" name="email">
+                            <small>Error mensaje</small>
+                        </div>
+                        <div class="text-area">
+                            <label for="mensaje">Mensaje</label>
+                            <textarea id="mensaje" name="mensaje" placeholder="Deja tu mensaje">
+                            </textarea>
+                            <small>Mínimo 10 caracteres</small>
+                        </div>
+                    </fieldset>
+                </form>
+            </div>
+        </section>
+
+<section class="formu-2" id="formu-2">
+    <!--Tarjetas informativas de tratamiento-->
+    <h2>Opciones y servicios de Farmacia </h2>
+    <div class="formu-2-contenido">
+        <div class="tto">
+            <div class="tto-cards">
+                <h3>Dispensación y seguimiento de medicación — 30 €/mes</h3>
+                <p>Entrega mensual de todos los medicamentos recetados, con revisión de dosis, posología y posibles interacciones entre fármacos.</p>
+            </div>
+            <div class="tto-cards">
+                <h3>Control y seguimiento del tratamiento — 25 €/mes</h3>
+                <p>Monitorización periódica del estado del paciente mediante mediciones básicas (tensión, glucosa, temperatura) y ajuste de recomendaciones según evolución.</p>
+            </div>
+            <div class="tto-cards">
+                <h3>Preparado personalizado - 45 €/mes</h3>
+                <p>Elaboración de un medicamento a medida cuando el fármaco comercial no se adapta al paciente: dosis pediátricas, alergias a excipientes, formas farmacéuticas especiales.</p>
+            </div>
+            <div class="tto-cards">
+                <h3>Gestión integral de recetas — 15 €/mes</h3>
+                <p>Coordinación y gestión de todas las recetas del paciente, incluidas las crónicas y electrónicas, con recordatorios de renovación y control de stock para que nunca falte medicación.</p>
+            </div>
+        </div>
+                <!--Descuentos-->
+            <div class="info-descuento">
+                <h3>Descuentos por duración del tratamiento</h3>
+                <div class="cb-option">
+                    <span class="cb-nombre">3 meses o más</span>
+                    <span class="cb-price">5% dto.</span>
+                </div>
+                <div class="cb-option">
+                    <span class="cb-nombre">6 meses o más</span>
+                    <span class="cb-price">10% dto.</span>
+                </div>
+                <div class="cb-option">
+                    <span class="cb-nombre">12 meses o más</span>
+                    <span class="cb-price">15% dto.</span>
+                </div>
+        </div>     
+    </div>
+</section>
+
+<section class="formu-3">
+    <div class="grid-config"> <!-- Grid de dos columnas y 2 filas-->
+        
+        <!-- Columna izquierda -->
+        <div class="col-izquierda">
+
+            <!--Selecciona tu servicio-->
+            <div class="cb-group">
+                <label for="seleccion-productos">Selecciona tu servicio</label>
+                <select name="seleccion-productos" id="seleccion-productos">
+                    <option value="opcion0">— Selecciona tu servicio</option>
+                    <option value="producto1">Dispensación y seguimiento —-------------- 30 €/mes</option>
+                    <option value="producto2">Control y seguimiento —-------------- 25 €/mes</option>
+                    <option value="producto3">Preparado personalizado —-------------- 45 €/mes</option>
+                    <option value="producto4">Gestión integral de recetas —-------------- 15 €/mes</option>
+                </select>
+            </div>
+
+            <!-- Extras -->
+            <div class="extras">
+                <h3>Extras</h3>
+                <label class="cb-option">
+                    <input type="checkbox" class="checkbox-extra" value="7">
+                    <span class="cb-nombre">Preparación de pastillero semanal</span>
+                    <span class="cb-price">+7€</span>
+                </label>
+                <label class="cb-option">
+                    <input type="checkbox" class="checkbox-extra" value="5">
+                    <span class="cb-nombre">Gestión de recetas electrónicas</span>
+                    <span class="cb-price">+5€</span>
+                </label>
+                <label class="cb-option">
+                    <input type="checkbox" class="checkbox-extra" value="4">
+                    <span class="cb-nombre">Entrega a domicilio</span>
+                    <span class="cb-price">+4€</span>
+                </label>
+                <label class="cb-option">
+                    <input type="checkbox" class="checkbox-extra" value="10">
+                    <span class="cb-nombre">Revisión de interacciones</span>
+                    <span class="cb-price">+10€</span>
+                </label>
+            </div>
+
+            <!-- Plazo -->
+            <div class="plazo">
+                <label for="plazo-valor">Duración del tratamiento</label>
+                <div class="plazo-inputs">
+                    <input type="number" id="plazo-valor" min="1" max="24" value="1">
+                    <select id="plazo-unidad">
+                        <option value="meses" selected>Meses</option>
+                    </select>
+                </div>
+                <p id="plazo-info">Introduce la duración de tratamiento para comprobar tu descuento.</p>
+            </div>
+        </div>
+
+        <!-- Columna derecha -->
+        <div class="col-derecha">
+
+            <!-- Precio final -->
+            <div class="presupuesto">
+                <h3>Presupuesto</h3>
+                <div class="p-total">
+                    <div class="p-total-item"><span>Servicios</span><span id="bd-productos">0 €</span></div>
+                    <div class="p-total-item"><span>Extras</span><span id="bd-extras">0 €</span></div>
+                    <div class="p-total-item" id="bd-descuento-row" style="display:none">
+                        <span>Descuento</span><span id="bd-descuento">0 €</span>
+                    </div>
+                    <div class="p-total-item">
+                        <span>Total estimado</span>
+                        <span id="total-num">0 €</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+            <div class="condiciones">
+                <label class="cb-privacidad">
+                    <input type="checkbox" id="privacidad">
+                    He leído y acepto la <a href="#">política de privacidad</a>
+                </label>
+                <div class="botones">
+                <button type="button" id="btn-reset">Resetear</button>
+                <button type="button" id="btn-enviar">Enviar presupuesto</button>
+        </div>
+    </div>
+
+    </main>
+
+<!-- Footer-->
+    <footer class="footer-inner">
+        <div class="titulos-footer">
+            <div>Redes sociales</div>
+            <div>Nosotros</div>
+            <div>Encuentranos</div>
+            <div>Información legal</div>
+        </div>
+        <div class="footer-contenido">
+            <div class="social-media-icons">
+                    <img src="../assets/iconos/facebook.jpg" alt="icono-facebook" width="736" height="736">
+                    <img src="../assets/iconos/gmail.jpg" alt="icono-gmail" width="736" height="736">
+                    <img src="../assets/iconos/instagram.jpg" alt="icono-instagram" width="736" height="736">
+                    <img src="../assets/iconos/tiktok.jpg" alt="icono-tiktok" width="736" height="736">
+                    <img src="../assets/iconos/whatsapp.jpg" alt="icono-whatsapp" width="736" height="736">
+                    <img src="../assets/iconos/x-icon.jpg" alt="icono-x" width="736" height="736">
+            </div>
+            <div class="info-empresa">
+                <ul>
+                    <li><a href="#">FAQ</a></li>
+                    <li><a href="#">Acerca de nosotros</a></li>
+                </ul>
+            </div>
+            <div class="direccion">
+                <h4>Dirección</h4>
+                <p>Avenida del Reino de Valencia<br>46015<br>Valencia</p>
+            </div>
+            <div>
+                <ul>
+                    <li><a href="#">Aviso legal</a></li>
+                    <li><a href="#">Política de privacidad</a></li>
+                    <li><a href="#">Política de cookies</a></li>
+                    <li><a href="#">Terminos y condiciones</a></li>
+                </ul>
+            </div>
+
+        </div>
+    </footer>
+</body>
+</html>

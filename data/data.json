@@ -1,0 +1,118 @@
+{
+    "medicamentos":[
+    {
+        "farmaco": "Paracetamol",
+        "categoria": "analgésico",
+        "descripcion": "analgésico y antipirético de uso común",
+        "usos":[
+            "dolor de cabeza",
+            "fiebre",
+            "dolor muscular" ], 
+        "prescripcion": false,
+        "precio":"2.99"
+    },
+
+    {
+        "farmaco": "Ibuprofeno",
+        "categoria": "antiinflamatorio",
+        "descripcion": "antiinflamatorio no esteroidal para aliviar dolor e inflamación",
+        "usos":[
+            "dolor articular",
+            "dolor menstrual",
+            "inflamaciones agudas",
+            "fiebre"
+        ], 
+        "prescripcion": false,
+        "precio":"5.99"
+    },  
+    {
+        "farmaco": "Loratadina",
+        "categoria": "Antihistamínico",
+        "descripcion": "medicamento para el tratamiento de alergias",
+        "usos":[
+            "alergias",
+            "urticaria",
+            "picazón"
+        ], 
+        "prescripcion": true,
+        "precio":"9.99"
+    },
+    {
+        "farmaco": "Amoxicilina",
+        "categoria": "Antibiótico",
+        "descripcion": "antibiotico para tratar infecciones bacterianas",
+        "usos":[
+            "infecciones respiratorias",
+            "infecciones urinarias",
+            "infecciones de la piel"
+        ], 
+        "prescripcion": true,
+        "precio":"11.90"
+    },
+        {
+        "farmaco": "Omeprazol",
+        "categoria": "Antiácido",
+        "descripcion": "medicamento que reduce la producción de ácido en el estómago",
+        "usos":[
+            "reflujo gastroesofágico",
+            "úlceras gástricas"
+        ], 
+        "prescripcion": false,
+        "precio":"7.90"
+        },
+        {
+        "farmaco": "Salbutamol",
+        "categoria": "Broncodilatador",
+        "descripcion": "fármaco utilizado para aliviar los síntomas del asma y otras enfermedades respiratorias agudas",
+        "usos":[
+            "asma",
+            "enfermedad pulmonar obstructiva crónica (EPOC)"
+        ], 
+        "prescripcion": true,
+        "precio":"15.90"
+        },
+        {
+        "farmaco": "Metformina",
+        "categoria": "Antidiabético",
+        "descripcion": "medicamento utilizado para tratar la diabetes tipo 2",
+        "usos":[
+            "diabetes tipo II"
+        ], 
+        "prescripcion": true,
+        "precio":"12.50"
+        },
+        {
+        "farmaco": "Losartan",
+        "categoria": "antihipertensivo",
+        "descripcion": "medicamento utilizado para tratar la hipertensión arterial",
+        "usos":[
+            "hipertensión"
+        ], 
+        "prescripcion": true,
+        "precio":"4.90"
+        },
+        {
+        "farmaco": "Diclofenaco",
+        "categoria": "antiinflamatorio",
+        "descripcion": "antiinflamatorio no esteroidal para aliviar el dolor e inflamación aguda",
+        "usos":[
+            "artritis",
+            "dolor menstrual"      
+        ], 
+        "prescripcion": false,
+        "precio":"6.50"
+        },
+        {
+        "farmaco": "Fluoxetina",
+        "categoria": "Antidepresivo",
+        "descripcion": "medicamento utilizado para tratar la depresión y otros trastornos mentales",
+        "usos":[
+            "depresión",
+            "trastorno obsesivo-compulsivo (TOC)",
+            "trastorno de pánico"
+        ], 
+        "prescripcion": true,
+        "precio":"15.90"
+        }
+    ]
+}
