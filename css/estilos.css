@@ -29,10 +29,30 @@ main{
     display: flex;
     flex-direction: column;
     background-color: whitesmoke;
+    width: 100%;
+    min-height: 100vh;
+    padding-top: 80px;
+    align-self: stretch;
 }
-/*----------------------------------------------------
-*----------------------- HEADER ------------------
-----------------------------------------------------*/
+
+.main-grid{
+    display: grid;
+    grid-template-columns: 300px 1fr;  
+    border:1px solid black;
+    margin-bottom: 4rem;
+    min-height: 100vh;
+    align-items: start;
+    gap:2rem;
+    padding: 2rem;
+    padding-top: 120px;
+}
+
+
+
+/*------------------------------------------------------
+//                 PAGINA INDEX - HEADER
+/*------------------------------------------------------*/
+
 
 /*****      NAVBAR     ******/
 
@@ -50,10 +70,16 @@ main{
     margin: 10px 0;
     padding-left: 2rem;
 }
-.navbar h1{
+
+.navbar-titulo{
     font-family: "public-sans";
     text-transform: uppercase;
+    font-size:2rem;
+    word-break: break-all;
+    width: 110px;
+    line-height: 2rem;;
 }
+
 .navbar ul{
     display: flex;
     justify-content: space-evenly;
@@ -85,9 +111,12 @@ main{
 .enlace.active{
     background-color: #d6c6b8;
 }
-/*----------------------------------------------------
------------------------ MAIN SECTION ------------------
-----------------------------------------------------*/
+
+/*------------------------------------------------------
+//                 PAGINA INDEX - 
+                        HERO
+/*------------------------------------------------------*/
+
 
 /*****      HERO     ******/
 
@@ -114,7 +143,7 @@ main{
     text-transform: uppercase;
     letter-spacing: 0.15em;
     border: none;
-    background-color: none;
+    background-color: transparent;
     padding: 0;
     margin-top:20px;
 }
@@ -129,12 +158,19 @@ main{
     border-radius: 20px;
     background-color: white;
 }
+
 .titulo-h1{
+    display: flex;
+    flex-direction: column;
     font-size: 8rem;
     font-weight: 500;
     font-family: "zalando";
     text-transform: uppercase;
     justify-content: center;
+    background: linear-gradient(135deg, #070000, #fffffff5);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
 }
 
 .hero h2{
@@ -159,24 +195,19 @@ main{
    }
 
 
+/*------------------------------------------------------
+//                 PAGINA INDEX 
+                DIV MAIN GRID - BARRA LATERAL
+/*------------------------------------------------------*/
 
-/******* DIV MAIN GRID ******/
 
-.main-grid{
-    display: grid;
-    grid-template-columns: 300px 1fr;  
-    border:1px solid black;
-    margin-bottom: 4rem;
-}
-
-/******** DIV MAIN GRID *******
-********** Barra Lateral ********/
 
 .barra-lateral{
     display: grid;
     grid-template-rows: repeat(6,1fr);
     border: 2px solid black;
     position: sticky;
+    top:0px;
     background-color: white;
 }
 .barra-lateral > div{
@@ -184,6 +215,7 @@ main{
     justify-content: center;
     align-items: center;
     border-bottom: 1px solid black;
+    padding: 2rem;
 }
 
 .bl-logo{
@@ -284,18 +316,21 @@ main{
     flex-direction: column;
     justify-content: center;
 }
-
+.dia{
+    font-weight: 700;
+    font-size: 1.8rem;
+}
 
 .bl-newsletter{
     display: flex;
-    flex-direction: colum;
+    flex-direction: column;
     justify-content: space-around;
 }
 
 .bl-form{
     display: flex;
     flex-direction: column;
-    max-width: 60%;
+    justify-content: center;
 }
 .bl-form button{
     align-self: flex-end;
@@ -303,11 +338,14 @@ main{
 .bl-newsletter p{
     font-size: 1.6rem;
     padding: 1rem;
-    max-width: 60%;
+}
+.bl-form input{
+    width: 100%;
 }
 
 .bl-horarios{
     font-size:1.5rem;
+    min-height: 400px;
 }
 
 #estado-farmacia {
@@ -336,9 +374,10 @@ main{
 }
 
 
-
-/******** DIV MAIN SECTION *******
-********** Historia ********/
+/*------------------------------------------------------
+//                 PAGINA INDEX 
+                DIV MAIN SECTION - HISTORIA
+/*------------------------------------------------------*/
 
 .main-section{
     display: flex;
@@ -375,11 +414,6 @@ main{
     gap: 1.2rem;
 }
 
-.historia-cajita {
-    background:white;
-    border-radius: 1.6rem;
-    padding: 3rem 2.4rem;
-}
 
 .historia-cajita-oscura {
     grid-column: span 2;
@@ -413,8 +447,12 @@ main{
     transform: translateY(50px);
     transition: all 0.6s ease-in-out;
 }
-/******** DIV MAIN SECTION *******
-********** Div Servicios ********/
+
+
+/*------------------------------------------------------
+//                 PAGINA INDEX 
+                DIV MAIN SECTION - SERVICIOS
+/*------------------------------------------------------*/
 
 .servicios{
     display: flex;
@@ -476,7 +514,6 @@ main{
 }
 
 
-
 .tarjeta{
     border-bottom: 2px solid black;
     padding: 10px 10px 20px 8px;
@@ -491,10 +528,11 @@ main{
 
 
 
+/*------------------------------------------------------
+//                 PAGINA INDEX 
+                DIV MAIN SECTION - CONVENIO
+/*------------------------------------------------------*/
 
-
-/******** DIV MAIN SECTION *******
-********** Div convenio ********/
 
 .convenio {
     background-color:white;
@@ -565,8 +603,12 @@ main{
 }
 
 
-/******** DIV MAIN SECTION *******
-********** Div stock (Json) ********/
+
+/*------------------------------------------------------
+//                 PAGINA INDEX 
+                DIV MAIN SECTION - STOCK (JSON)
+/*------------------------------------------------------*/
+
 
 .stock{
     margin: 40px auto;   
@@ -580,14 +622,19 @@ main{
     background-color:#d6c6b871;
 }
 
-/******** DIV MAIN SECTION *******
-********** Div Blog ********/
+
+/*------------------------------------------------------
+//                 PAGINA INDEX 
+                DIV MAIN SECTIOM - BLOG
+/*------------------------------------------------------*/
+
+
 .enlaces-blog{
     display: flex;
     flex-direction: column;
 }
 
-.enlaces-blog h2{
+.enlaces-blog h3{
     font-size: 2rem;
     margin-bottom: 2rem;
     background-color: #d6c6b871;
@@ -607,25 +654,27 @@ main{
 }
 
 .enlaces-blog li a:hover{
-    background-color: #d6c6b871;   
-    color:black; 
+    background-color: #666;   
+    color:white; 
     transform: translateX(10px);
 }
 
 
 
-/*----------------------------------------------------
-*----------------------- FOOTER ------------------
-----------------------------------------------------*/
+/*------------------------------------------------------
+//                 FOOTER
+/*------------------------------------------------------*/
+
 
 footer{
     background-color:whitesmoke;
 }
+
 .titulos-footer{
     display: flex;
     justify-content: space-around;
-    font-size: 1.5rem;
-    font-weight: 600;
+    font-size: 1.8rem;
+    font-weight: 500;
     width: 100%;
     border-bottom: 1px solid black;
     padding-bottom: 15px;
@@ -637,7 +686,7 @@ footer{
     align-items: stretch;
     padding: 10px 0;
     margin-top: 0;
-    font-size: 1rem;
+    font-size: 1.4rem;
     background-color: white;
 }
 
@@ -655,8 +704,6 @@ footer{
     list-style: none;
     font-size: 1rem;
 }
-
-
 
 .footer-contenido ul li a{
     text-decoration: underline;
@@ -679,14 +726,644 @@ footer{
     display: flex;
     justify-content: center;
     font-size: 1rem;
+    padding: 10px;
+    background-color: white;
+}
+
+
+/*------------------------------------------------------
+//                 PAGINA DE CONTACTO
+/*------------------------------------------------------*/
+
+
+
+
+.resena p{
+    font-size: 1.5rem;
+    padding:40px;
+}
+
+#map{
+    width: 95%;
+    height: 600px;
+    align-content: center;
+    margin-top:100px;
+}
+
+
+
+
+/*------------------------------------------------------
+//                 PAGINA DE PRESUPUESTO
+/*------------------------------------------------------*/
+
+
+.formu-1{
+    display: flex;
+}
+
+/*------------------------------------------------------
+//                 PAGINA DE PRESUPUESTO
+                    FORMULARIO 1
+/*------------------------------------------------------*/
+
+
+#formulario label{
+    font-size: 1.6rem;
+}
+
+.izquierda{
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    padding: 50px;
+    background-image: url(../assets/images/portada6.jpg);
+    background-size: cover;
+    background-position: center;
+    align-items: center;
+    border-radius: 10px;
+}
+
+.izquierda >div{
+    max-width: 400px;
+}
+
+.izq-titulo{
+    font-size: 4rem;
+    text-decoration: underline;
+    margin-bottom: 30px;
+    text-transform: uppercase;
+    font-family: "zalando";
+}
+.izquierda h2{
+    font-size: 1.8rem;
+    padding: 20px;
+    background-color:#4c6eadbb;
+    color: white;
+    border: 2px solid black;
+    border-radius: 10px;
+    font-family: "public-sans";
+    align-items: center;
+}
+.izquierda p{
+    font-size: 1.5rem;;
+    padding: 30px;
+    background-color: white;
+
+}
+/*------------------------------------------------------
+//                 PAGINA DE PRESUPUESTO
+                    FORMULARIO 1 - COLUMNA DERECHA
+/*------------------------------------------------------*/
+
+
+
+
+.derecha{
+    width: 50%;
+}
+.derecha h2{
+    font-size: 2rem;
+    text-transform: uppercase;
+    font-weight: 700;
+
+}
+#formulario{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    font-size: 1rem;
+    padding: 50px;
+
+}
+
+fieldset{
+    display: flex;
+    flex-direction: column;
+    padding: 20px 20px;
+    align-items: start;
+    background-color: white;
+}
+
+.form-control{
+    display:flex;
+    flex-direction: column;
+    margin-bottom: 1.5rem;
+    width: 100%;
+}
+
+.form-control input{
+    border: none;
+    border-bottom: 2px solid black;
+    background: transparent;
+    width: 100%;
+    height: 30px;
+}
+
+.text-area{
+    border:none;
+    background:transparent;
+    padding: 0.5rem;
+    height: 100px;
+    width: 100%;
+}
+
+.boton-enviar{
+    width: 100%;
+    display: flex;
+    justify-content: flex-end; 
+}
+
+.boton-enviar button{
+    font-size: 1.6rem;
+    padding: 8px 20px;
+    cursor: pointer;
+    margin-top: 20px;
+    background-color: #D5CFC4;
+    border-radius: 5px;
+    box-shadow: 0;
+    appearance: none;
+}
+
+small{
+    background-color: green;
+    padding: 0.5rem;
+    color: white;
+    bottom: 0px;
+    left:0px;
+    visibility: hidden;
+}
+
+.form-control small{
+    visibility: hidden;
+}
+
+.form-control.success input{
+    border-color:antiquewhite;
+}
+
+.form-control.error input{
+    border-color:red
+}
+
+.form-control.error small{
+    visibility: visible;
+}
+
+/*------------------------------------------------------
+//                 PAGINA DE PRESUPUESTO
+                    FORMULARIO 2 - CARDS
+/*------------------------------------------------------*/
+
+
+
+
+.formu-2{
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    gap:50px;
+    margin-top: 50px;
+}
+.formu-2-contenido{
+    display: flex;
+    flex-direction: column;
+    align-items:center;
+    gap:20px;
+    width: 100%;
+    max-width: 800px;
+    
+}
+
+.formu-2 h2{
+    font-size:2.6rem;
+    text-transform: uppercase;
+}
+
+.tto {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+    margin-bottom: 3rem;
+    max-width: 800px;
+}
+
+.tto-cards {
+    background: #ffffffcc;
+    color: black;
+    padding: 1.5rem;
+    border-left: 3px solid #8A8578;
+    max-width: 350px;
+    transition: all 0.3s ease-in-out;
+}
+
+.tto-cards h3 {
+    font-size: 1.5rem;
+    margin-bottom: 0.8rem;
+    color: #1A1A18;
+    line-height: 1.4;
+    font-family: "public-sans";
+}
+
+.tto-cards p {
+    font-size: 1.5rem;
+    color: #8A8578;
+    line-height: 1.6;
+    font-weight: 300;
+}
+
+.tto-cards:hover{
+    background-color:#8A8578;
+    color: white;
+    transition: background 0.1s;
+}
+.tto-cards p:hover{
+    background-color:#8A8578;
+    color:white;
+}
+
+.info-descuento, .cb-option{
+    background-color: #ffffffcc;
+    color: black;
+    width: 100%;
+    padding: 40px;
+    border-bottom: 1px solid #D5CFC4;
+}
+
+/*------------------------------------------------------
+//                 PAGINA DE PRESUPUESTO
+                    FORMULARIO 2 - CHECKBOX
+/*------------------------------------------------------*/
+
+
+.cb-section{
+    display: flex;
+    justify-content: center;
+    padding: 40px;
+
+}
+
+.cb-group{
+    width: 500px;
+    display: flex;
+    flex-direction: column;
+    gap:1rem;
+}
+
+#seleccion-productos {
+    height: 45px;       
+    font-size: 1rem;   
+    padding: 0 1rem;   
+    border: 1.5px solid #D5CFC4;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/*------------------------------------------------------
+//                 PAGINA DE PRESUPUESTO
+                    FORMULARIO 3 - EXTRAS
+/*------------------------------------------------------*/
+
+.formu-3{
+    width: 100%;
+    padding: 40px;
+    flex-direction: column;
+}
+.grid-config{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
+    max-width: 1000px;
+    margin: 0 auto;
+    gap:30px;
+}
+/*------------------------------------------------------
+//                 PAGINA DE PRESUPUESTO
+                FORMULARIO 3 - COLUMNA IZQUIERDA
+/*------------------------------------------------------*/
+
+
+.col-izquierda{
+    display: flex;
+    flex-direction: column;
+    gap:2rem;
+}
+
+
+ /******** Selecciona tu servicios ***********/
+
+.cb-group label {
+    font-size: 2rem;  
+}
+.cb-option{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.8rem 1rem;
+    font-size: 1.7rem;
+}
+
+
+.cb-option:has(input:checked){
+    border: #C9A84C;
+    background-color:#8a8578cd;
+    color:white;
+}
+
+.cb-option input[type="checkbox"]{
+    position: absolute;
+    opacity: 0;
+    width: 0;
+}
+
+
+#seleccion-productos {
+    font-size: 1.7rem; 
+}
+/******* Extras *******/
+.extras{
+    display: flex;
+    flex-direction: column;
+    gap:0.7rem;
+    width: 100%;
+    margin:0;
+    background-color: #d5cfc44f;
+    padding: 20px;
+
+}
+
+.extras h3, .info-descuento h3, .plazo label{
+    font-size: 2rem;
+    text-transform: uppercase;
+    font-weight: 700;
+}
+/****** Descuento ******/
+
+
+.plazo{
+    background-color: #d5cfc44f;
+    color: black;
+    padding: 40px;
+    font-size:1.6rem;
+}
+
+.plazo input{
+    font-size: 1.6rem;
+}
+#plazo-unidad{
+    font-size:1.6rem
+} 
+
+
+/********* COLUMNA DERECHA *********/
+/********  Precio Final **********/
+.col-derecha{
+    position: sticky;
+    top:100px;
+}
+
+.presupuesto{
+    background-color: white;
+    padding: 40px;
+    border: 1px solid #D5CFC4;
+}
+
+.presupuesto h3{
+    font-size: 1.8rem;
+    margin-bottom: 1.5rem;
+    text-transform: uppercase;
+}
+
+.p-total-item{
+    display: flex;
+    justify-content: space-between;
+    padding: 0.8rem 0;
+    border-bottom: 1px solid black;
+    font-size: 1.6rem;
+}
+
+#bd-descuento-row{
+    display:none;
+}
+
+/****** Condiciones ********/
+
+.condiciones{
+    display: flex;
+    justify-content: space-around;
+    font-size: 1.8rem;
+    border-top: 2px solid black;
+    padding: 40px;
+    margin-bottom: 80px;
+}
+
+#btn-reset, #btn-enviar{
+    padding: 15px;
+    font-size: 1.6rem;
+    background-color: #4c6eadbb;
+    color: white;
+}
+
+
+
+
+
+body{
+    width: 100%;
+
 }
 
 
 /*----------------------------------------------------
-*-------------- PAGINA PRESUPUESTO ------------------
-----------------------------------------------------*/
+-------------- PAGINA PRODUCTO ------------------
+---------------------------------------------------*/
+
+.programa-container{
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap:30px;
+    background-image: url(../assets/images/portada3.jpg);
+    background-size:cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 90vh;
+ 
+
+}
+.programa-container h1{
+    font-size: 8rem;
+    font-weight: 500;
+    font-family: "zalando";
+    text-transform: uppercase;
+    margin-top: 20px;
+    text-transform: uppercase;
+    margin-left: 30px;
+    max-width: 600px;
+    background: linear-gradient(135deg, #0e432a, #fffffff5);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+
+}
+.programa-container p{
+    font-size: 2rem;
+    max-width: 40%;
+    font-family: "roboto-mono";
+    border: 2px solid rgb(14, 50, 14);
+    background-color:white;
+    padding: 30px;
+    border-radius: 10px;
+    transition: all 0.5s ease-in-out;
+    
+
+}
 
 
+.carousel-container{
+    display:flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items:center;
+    max-width: 80%;
+    position: relative;
+    margin-bottom: 300px;
+    margin: 200px auto 300px auto;
+}
 
+.carousel-productos{
+    display:flex;
+    width: 100%;
+}
+
+.carousel{
+    display:flex;
+    width: 100%;
+}
+.caja{
+    display:flex;
+    height: 450px;
+    width: 250px;
+    border: 2px solid black;
+}
+
+.caja.active{
+    flex:2;
+    transform: scale(1.2);
+    z-index: 10;
+}
+
+.caja.inactive{
+    flex:1;
+    opacity:1;
+    transform: scale(0.8)
+}
+
+.caja img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    cursor: pointer;
+}
+
+.programa-container{
+    display: flex;
+    flex-direction: column;
+}
+
+.prev-btn, .next-btn{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    position:absolute;
+    width: 50px;
+    height: 50px;
+    top:50%;
+    padding: 0;
+    background-color: white;
+    color: grey;
+    border: none;
+    font-size: 5rem;
+    z-index:100;
+    cursor: pointer;
+
+}
+
+.prev-btn{
+    left: -40px;
+}
+
+.next-btn{
+    right: -40px;
+}
+
+
+.dots-container{
+    display:flex;
+    justify-content: center;
+    margin-top:50px;
+}
+
+.dot{
+    width: 10px;
+    height: 10px;
+    background-color: grey;
+    border-radius: 50%;
+    margin: 0 5px;
+    transition: all 0.5 ease-in-out;
+}
+
+.dot.active{
+    background-color: rgb(7, 42, 7);
+}
+
+
+/*----------------------------------------------------
+-------------- SECCION TARJETAS INFORMATIVAS ------------------
+---------------------------------------------------*/
+
+
+.cards{
+    margin: 0 auto;
+    margin-bottom: 100px;
+
+}
+.card{
+    display: grid;
+    grid-template-columns: repeat(2,0.8fr);
+    grid-template-rows: 400px auto;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.card p{
+    font-size: 1.8rem;
+    font-family: "roboto-mono";
+    padding: 30px;
+    text-align:center;
+    align-self: center;
+    width: 80%;
+}
+
+
+.card img{
+    height: 60%;
+    width: 80%;
+    object-fit: cover;
+    margin-left: 50px;
+}
+
+.card {
+    transition: background-color 0.3s ease;
+}
+
+.card:hover {
+    background-color: beige;
+}
+
+.card:hover p {
+    color: black;
+}
 
 

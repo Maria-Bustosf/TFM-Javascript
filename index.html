@@ -6,13 +6,12 @@
     <title>Inicio - Farmacia Donpepe</title>
     <link rel="stylesheet" href="./css/estilos.css">
     <script src="./script/script.js" defer></script>
-    <script src="./script/galeria.js" defer></script>
 </head>
 <body>
 
     <header>
         <nav class="navbar" id="navbar">
-                <h1>Farmacia<br>Donpepe</h1>
+                <span class="navbar-titulo">Farmacia Donpepe</span>
             <ul>
                 <li><a class="enlace active" href="./index.html">Inicio</a></li>
                 <li><a class="enlace" href="./views/galeria.html">Productos</a></li>
@@ -26,12 +25,16 @@
         <section class="hero">
         
             <div class="titulo-hero">
-                <h1 class="titulo-h1">
-                Farmacia <br> D(<span class="contenedor-pill"><img src="./assets/images/pildora.png" alt="pildora"></span>)npepe
+            <!--   <h1 class="titulo-h1">
+                Farmacia D(<span class="contenedor-pill"><img src="./assets/images/pildora.png" alt="pildora"></span>)npepe
                 </h1>
                 <h2>Tu salud, nuestra dedicacion</h2>
-             <p class="hero-tag">Desde 1986 · Valencia</p>
-
+             -->
+            <h1 class="titulo-h1">
+                <span>Farmacia</span>
+                <span>D(<span class="contenedor-pill"><img src="./assets/images/pildora.png" alt="pildora"></span>)npepe</span>
+            </h1>
+            <p class="hero-tag">Desde 1986 · Valencia</p>
             </div>  
         </section>
        
@@ -50,9 +53,9 @@
             <div class="bl-horarios">
                 <h2>Horarios</h2>
                 <p id="estado-farmacia"></p> 
-                <p><strong>Lunes a viernes</strong> <br> 09:00 - 19:00 hrs</p>
-                <p><strong>Sábados</strong> <br> 09:30 - 13:30 hrs</p>
-                <p><strong>Domingo</strong><br>Cerrado</p>
+                <p><span class="dia">Lunes a viernes</span> <br> 09:00 - 19:00 hrs</p>
+                <p><span class="dia">Sábados</span> <br> 09:30 - 13:30 hrs</p>
+                <p><span class="dia">Domingo</span><br>Cerrado</p>
             </div>
 
             <div class="bl-imc" id="bl-imc">
@@ -76,12 +79,12 @@
             <div class="bl-marcas">
                 <h3>Marcas</h3>
                 <div class="marcas-grid">
-                    <img src="./assets/images/clinique.jpg" alt="logo clinique">
-                    <img src="./assets/images/loreal.jpg" alt="logo loreal">
-                    <img src="./assets/images/neutrogena.jpg" alt="logo neutrogena">
-                    <img src="./assets/images/ordinary.jpg" alt="logo ordinary">
-                    <img src="./assets/images/vichy.jpg" alt="logo vichy">
-                    <img src="./assets/images/isdin.jpg" alt="logo isdin">
+                    <img src="./assets/images/clinique.jpg" alt="logo clinique" width="621" height="621">
+                    <img src="./assets/images/loreal.jpg" alt="logo loreal" width="400" height="400">
+                    <img src="./assets/images/neutrogena.jpg" alt="logo neutrogena" width="400" height="400">
+                    <img src="./assets/images/ordinary.jpg" alt="logo ordinary" width="736" height="736">
+                    <img src="./assets/images/vichy.jpg" alt="logo vichy" width="736" height="736">
+                    <img src="./assets/images/isdin.jpg" alt="logo isdin" width="736" height="736">
                 </div>
             </div>
         </aside>
@@ -116,10 +119,11 @@
                 </div>
                 <div class="lista-enlaces">
                     <ul class="ul-enlaces">
-                        <li data-img="./assets/images/envio.jpg">Envío - Click & Collect</li>
-                        <li data-img="./assets/images/dermato.jpg">Dermatología</li>
-                        <li data-img="./assets/images/atencion.jpg">Atención telefónica</li>
-                        <li data-img="./assets/images/constantes.jpg">Toma de constantes</li>
+                        <li data-img="./assets/images/envio.jpg" alt="imagen con texto de envío gratis" width="736" height="736">Envío - Click & Collect</li>
+                        <li data-img="./assets/images/dermato.jpg" alt="imagen con texto de dermatologia" width="736" height="736">Dermatología</li>
+                        <li data-img="./assets/images/atencion.jpg" alt="imagen con texto atencion telefonica con especialistas" width="736" height="736"
+                        >Atención telefónica</li>
+                        <li data-img="./assets/images/constantes.jpg" alt="imagen con texto de toma de constantes" width="736" height="736">Toma de constantes</li>
                     </ul> 
                     <div class="servicios-imagen">  
                         <img id="imagen-dinamica" src="./assets/images/envio.jpg" alt="imagenes de servicios ofrecidos">
@@ -148,7 +152,7 @@
                 </div>
             </div>
             <div class="enlaces-blog">
-                <h2>BLOG</h2>
+                <h3>BLOG</h3>
                 <ul>
                     <li><a href="#">Recomendaciones generales sobre el cuidado en salud</a></li>
                     <li><a href="#">Preparate para los cambios de temperatura</a></li>

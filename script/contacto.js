@@ -1,4 +1,4 @@
-/*let options = {
+let options = {
     enableHighAccuracy: true,
     timeout: 5000,
     maximumAge: 0
@@ -23,15 +23,16 @@ function success(position){
         attribution: 'Mi openStreetMap'
     }).addTo(map)
 
+    
     let inicio = L.icon({
-        iconUrl: '/assets/iconos/location1.png',
+        iconUrl: '../assets/iconos/location1.png',
         iconSize: [40, 40],
         iconAnchor: [20, 40],
         popupAnchor: [0, -40]
     })
 
     let final = L.icon({
-        iconUrl: '/assets/iconos/location2.png',
+        iconUrl: '../assets/iconos/location2.png',
         iconSize: [40, 40],
         iconAnchor: [20, 40],
         popupAnchor: [0, -40]
@@ -71,8 +72,8 @@ function error(){
 } 
 
 
-*/
 
+/*
 let options = {
     enableHighAccuracy: true,
     timeout: 5000, 
@@ -104,7 +105,7 @@ function success(position){
     L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {attribution: 'Mi openStreetMap'}).addTo(map)
 L.marker([39.46469, -0.3736768,17]).addTo(map);
 
-    //**** Definir icono ***** */
+    // Definir icono
 
     let inicio = L.icon({
         iconUrl: '../assets/iconos/location1.png',
@@ -128,7 +129,7 @@ L.marker([39.46469, -0.3736768,17]).addTo(map);
 
 
 
-    /*****Calcular ruta.  */
+    //Calcular ruta.
     let control = L.Routing.control({
         waypoints: [
             L.latLng(latitude, longitude),
@@ -157,3 +158,4 @@ function error(){
     })
     L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {attribution: 'Mi openStreetMap'}).addTo(map)
 }
+*/
